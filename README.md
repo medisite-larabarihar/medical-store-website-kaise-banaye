@@ -37,7 +37,7 @@ address पर publish करें और एक ही dashboard से update
 - **Search और sharing:** पहली बार publish करने के बाद page titles और
   descriptions बदलें, social images डालें, और Open Graph, X (Twitter) व pharmacy
   structured data का फ़ायदा लें।
-- **English या हिंदी:** Builder और dashboard English या हिंदी में चलाएँ।
+- **English या हिंदी:** MediSite को English या हिंदी में चलाएँ।
 - **Android app:** Google Play पर MediSite app से website और stock संभालें।
 
 ## Website कैसे बनाएँ
@@ -125,12 +125,7 @@ Sources के लिए ऊपर [UP FSDA order](#up-fsda-order) देखे�
 
 ### क्या MediSite हिंदी में है?
 
-हाँ। Builder, dashboard और stock updater English या हिंदी में चला सकते हैं।
-Publish होने वाली store website अभी English में बनती है।
-
-### क्या MediSite सरकारी service है?
-
-नहीं। MediSite एक independent platform है, किसी सरकारी संस्था से जुड़ा नहीं है।
+हाँ। MediSite को आप English या हिंदी में चला सकते हैं।
 
 ## ज़िम्मेदारी से इस्तेमाल
 
