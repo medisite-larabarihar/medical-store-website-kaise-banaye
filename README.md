@@ -76,7 +76,7 @@ FSDA ने हॉस्पिटल फार्मेसी की इंस�
 **PTR** (रिटेलर की खरीद की कीमत) और **PTC** (ग्राहक को बेचने की कीमत) बताने की शर्त
 हॉस्पिटल फार्मेसी पर लागू है, उन पर भी जो भर्ती मरीज़ों को दवा देती हैं और जिनके
 अलावा मरीज़ों के पास कोई और ऑप्शन नहीं होता। अपने स्टोर के लिए मौजूदा निर्देश
-FSDA ऑफ़िस से कन्फ़र्म करें। देखें [UP सरकार का प्रेस नोट](https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_3c9436ef-2fba-4503-9d72-81340ec9eba5.pdf#page=2),
+FSDA ऑफ़िस से कन्फ़र्म करें। देखें [BW हेल्थकेयर वर्ल्ड](https://www.bwhealthcareworld.com/article/up-mandates-hospitals-to-disclose-medicine-purchase-and-selling-prices-636738),
 [The Indian Express](https://indianexpress.com/article/cities/lucknow/up-government-hospital-pharmacies-prices-medicines-10909769/)
 और [Medical Dialogues](https://medicaldialogues.in/news/industry/pharma/up-directs-hospital-pharmacies-to-display-medicine-purchase-selling-prices-launches-statewide-drive-185260)।
 
