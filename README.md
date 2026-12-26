@@ -11,7 +11,7 @@ MediSite भारत के मेडिकल स्टोर और फार
 एक ही डैशबोर्ड से अपडेट करते रहें।
 
 <p>
-  <a href="https://medisite.in/create/"><img src="assets/start-button.svg" alt="अपनी वेबसाइट बनाएँ, फ्री" height="64"></a>
+  <a href="https://medisite.in/hi/medical-store-website/#create"><img src="assets/start-button.svg" alt="अपनी वेबसाइट बनाएँ, फ्री" height="64"></a>
   <a href="https://medisite.in/previews/default/"><img src="assets/demo-button.svg" alt="लाइव डेमो स्टोर देखें" height="64"></a>
   <a href="https://play.google.com/store/search?q=MediSite%20pharmacy%20website&c=apps"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/hi_badge_web_generic.png" alt="Google Play पर पाएँ" height="64"></a>
 </p>
@@ -55,7 +55,7 @@ MediSite भारत के मेडिकल स्टोर और फार
 
 स्टेप्स:
 
-1. [MediSite](https://medisite.in/create/) खोलें और Google से साइन इन करें।
+1. [MediSite](https://medisite.in/hi/medical-store-website/#create) खोलें और Google से साइन इन करें।
 2. स्टोर की जानकारी, समय, फार्मासिस्ट और लाइसेंस की जानकारी भरें।
 3. स्टोर की फ़ोटो डालें।
 4. मोबाइल और डेस्कटॉप प्रीव्यू देखें।
@@ -83,6 +83,18 @@ FSDA ऑफ़िस से कन्फ़र्म करें। देख�
 MediSite फार्मेसी को ये जानकारी पब्लिश करने और काउंटर के QR कोड से वेबसाइट शेयर
 करने में मदद करता है। यह एक पब्लिशिंग टूल है, लीगल सर्टिफ़िकेशन सर्विस नहीं।
 
+## आदेश न मानने पर क्या हुआ?
+
+लखनऊ में FSDA ने 13 हॉस्पिटल फार्मेसी को नोटिस दिए। 1 अक्टूबर 2026 के आदेश का
+पालन न करने पर इनमें से 9 फार्मेसी के लाइसेंस सस्पेंड कर दिए गए। यह खबर
+[नवभारत टाइम्स](https://navbharattimes.indiatimes.com/state/uttar-pradesh/lucknow/fsda-notices-against-hospitals-licenses-pharmacies-suspended/articleshow/136242370.cms)
+और [टाइम्स ऑफ़ इंडिया](https://timesofindia.indiatimes.com/city/lucknow/fsda-suspends-licenses-of-9-hospital-pharmacies/articleshow/136232834.cms)
+ने दी।
+
+[मेडिकल डायलॉग्स](https://medicaldialogues.in/news/industry/pharma/up-directs-hospital-pharmacies-to-display-medicine-purchase-selling-prices-launches-statewide-drive-185260)
+के अनुसार 2 दिसंबर 2026 तक 149 हॉस्पिटल और फार्मेसी ने रेट दिखाने का यह नियम
+अपना लिया था। बाकी के लिए 31 दिसंबर की आख़िरी तारीख़ तय की गई।
+
 ## MediSite ही क्यों?
 
 - फार्मेसी की जानकारी, लाइसेंस और स्टॉक अपडेट के लिए ही बना है।
@@ -97,7 +109,7 @@ WhatsApp पर बताया जाएगा।
 
 ### मेडिकल स्टोर की वेबसाइट फ्री में कैसे बनाएँ?
 
-[medisite.in/create](https://medisite.in/create/) खोलें, Google से साइन इन करें,
+[medisite.in/hi/medical-store-website](https://medisite.in/hi/medical-store-website/#create) खोलें, Google से साइन इन करें,
 स्टोर, फार्मासिस्ट और लाइसेंस की जानकारी भरें, फ़ोटो डालें, पता चुनें और पब्लिश
 करें। ज़्यादातर स्टोर कुछ ही मिनटों में तैयार हो जाते हैं।
 
@@ -142,5 +154,5 @@ MediSite मेडिकल सलाह, जाँच या इलाज क�
 - फ़ोन और WhatsApp: +91 78959 84430
 
 <p>
-  <a href="https://medisite.in/create/"><img src="assets/start-button.svg" alt="अपनी वेबसाइट बनाएँ, फ्री" height="64"></a>
+  <a href="https://medisite.in/hi/medical-store-website/#create"><img src="assets/start-button.svg" alt="अपनी वेबसाइट बनाएँ, फ्री" height="64"></a>
 </p>
